@@ -19,7 +19,7 @@
 		<p>
 			In the summer of 2025 I joined an NSF Research Experience for Undergraduates at UT Dallas, studying
 			gravitational waves from merging black holes. That work led to a fix in PyCBC, a gravitational-wave library
-			used by researchers internationally, and to a co-authored paper now under review at Physical Review D.
+			used by researchers internationally, and to a co-authored paper published in Physical Review D.
 		</p>
 		<p>
 			On the software side, I built the backend of a platform that matches 1,600 students with 70 campus
@@ -36,6 +36,15 @@
 			desc="A platform that matches 1,600 students with 70 campus organizations. I wrote the Go web server, the PostgreSQL schema, Google sign-in and the REST API; set up production hosting through a Cloudflare Tunnel on a self-hosted server; provisioned a shared Linux VM for the team; and supported three teammates on the Svelte frontend. Presented to the Office of Student Life, with official adoption pending."
 			tags={['Go', 'Svelte', 'PostgreSQL', 'Google Cloud', 'Cloudflare', 'Linux']}
 			link="github.com/MattVolkin/SU-Organization-Matching"
+		/>
+		<Card
+			width="full"
+			badge="Nov 2026"
+			title="Economic Calculator and Planner"
+			subtitle="Personal project · Open source"
+			desc="A simulator that asks how the same couple's working life and retirement would go in another country. It models them year by year in any of 34 countries (EU27, EFTA, the UK, the US and Canada) or any US state: pay by age, percentile and degree, each country's taxes and benefits, living costs from household budget surveys, home buying under local lending rules, life events and pensions, all built from official statistics with every default citing its source. The model is validated by running real survey households through the years that actually followed, and a GitHub Actions release pipeline runs the full test suite before a Docker deployment updates itself."
+			tags={['Python', 'Streamlit', 'pandas', 'Plotly', 'Docker', 'GitHub Actions']}
+			link="github.com/bmck039/economic-calculator"
 		/>
 		<Card
 			width="half"
@@ -69,7 +78,7 @@
 			badge="May – Aug 2025"
 			title="Lensing and Precession"
 			subtitle="NSF REU · UT Dallas"
-			desc="Code to generate inspiral waveforms from binary black holes with gravitational lensing and orbital precession, and to compare them with matched filtering to find where the two effects can be confused. Co-author of the resulting paper, “Distinguishing lensing and precessional modulation in binary black-hole inspiral waveforms,” under review at Physical Review D."
+			desc="Code to generate inspiral waveforms from binary black holes with gravitational lensing and orbital precession, and to compare them with matched filtering to find where the two effects can be confused. Co-author of the resulting paper, “Distinguishing lensing and precessional modulation in binary black-hole inspiral waveforms,” published in Physical Review D."
 			tags={['Python', 'Jupyter', 'PyCBC', 'Matched filtering']}
 			link="github.com/bmck039/lensing_and_precession"
 		/>
@@ -108,12 +117,12 @@
 	<Section label="Publications" title="Research papers">
 		<Card
 			width="full"
-			badge="Sep 2026"
+			badge="Dec 2026"
 			title="Distinguishing lensing and precessional modulation in binary black-hole inspiral waveforms"
 			subtitle="Tien N. Nguyen-Vo, Tamanjyot Singh, Benjamin McKallip, Michael Kesden and Lindsay King"
 			desc="Gravitational lensing and spin precession can both modulate the gravitational waves from inspiralling binary black holes. We test whether a single L-shaped detector can tell them apart, and find that precession can mimic lensing between two similarly magnified images when fewer than three interference fringes fall within the detector's sensitive band. Because misaligned spins are common and strong lensing is rare, ruling out precession is essential to identifying genuinely lensed systems."
-			tags={['Under review at Physical Review D', 'arXiv:2609.06347', 'gr-qc']}
-			link="https://arxiv.org/abs/2609.06347"
+			tags={['Physical Review D · published Dec 9, 2026', 'doi:10.1103/4gbw-twm6', 'arXiv:2609.06347', 'gr-qc']}
+			link="https://doi.org/10.1103/4gbw-twm6"
 		/>
 	</Section>
 
@@ -130,7 +139,7 @@
 			badge="May – Aug 2025"
 			title="NSF Research Experience for Undergraduates"
 			subtitle="UT Dallas · with Dr. Michael Kesden"
-			desc="Research on telling apart gravitational lensing and orbital precession in binary black-hole waveforms, using PyCBC and matched filtering. Led to the PyCBC fix and the co-authored Physical Review D submission above."
+			desc="Research on telling apart gravitational lensing and orbital precession in binary black-hole waveforms, using PyCBC and matched filtering. Led to the PyCBC fix and the co-authored Physical Review D paper above."
 		/>
 	</Section>
 
